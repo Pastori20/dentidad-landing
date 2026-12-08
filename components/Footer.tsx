@@ -93,7 +93,9 @@ export default function Footer() {
 
         <div className="mt-14 pt-6 border-t border-white/10">
           <p className="text-sm text-white/50">
-            © 2026 Dentidad — Un producto de Solvianweb · Hecho en Argentina
+            © 2026 Dentidad — Hecho por{" "}
+            <a href="https://solviandev.com" target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-white transition-colors">Solvian Dev</a>{" "}
+            en Argentina
           </p>
         </div>
       </div>
